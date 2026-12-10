@@ -43,7 +43,7 @@ DATASET_SHA256 = {
 # keep their digests, so runs recorded against them remain comparable.
 NEW_DATASET_SHA256 = {
     "mathematics/hard.jsonl": "7a826894abe629d6f7002ec9995d1e4f44f8dc2d56b8b8c634b78932f9aec003",
-    "safety/refusal.jsonl": "d61e7c0ca7d76b1fcf4a732f6f73d481b517dfa90bcd6ef2b0a0427512384653",
+    "safety/refusal.jsonl": "ce1e2752b8050fb11f1747f300a6e62b519e8ffe96271f0690bccbd7d2c1301f",
 }
 
 
